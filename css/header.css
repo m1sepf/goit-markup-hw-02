@@ -17,23 +17,23 @@
   font-weight: 500;
   color: #2e2f42;
 }
-.header-item:hover,
-.header-item:focus {
-  color: #404bbf;
-}
 .header-link {
+}
+.header-link:hover,
+.header-link:focus {
+  color: #404bbf;
 }
 .contacts-list {
 }
 .contacts-item {
   color: #434455;
 }
-.contacts-item:hover,
-.contacts-item:focus {
-  color: #404bbf;
-}
-.contacts-item:active {
-  color: #404bbf;
-}
 .contacts-link {
+}
+.contacts-link:hover,
+.contacts-link:focus {
+  color: #404bbf;
+}
+.contacts-link:active {
+  color: #404bbf;
 }
