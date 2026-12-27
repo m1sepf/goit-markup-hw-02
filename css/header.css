@@ -1,0 +1,28 @@
+.header {
+}
+.header-logo {
+  font-family: 'Raleway', sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 1.33;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: #2e2f42;
+}
+.header-nav {
+}
+.header-list {
+}
+.header-item {
+  font-weight: 500;
+  color: #2e2f42;
+}
+.header-link {
+}
+.contacts-list {
+}
+.contacts-item {
+  color: #434455;
+}
+.contacts-link {
+}
